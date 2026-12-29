@@ -99,6 +99,8 @@
       )
       show: text.with(fill: color)
     }
+  } else if equation.func() == math.class {
+    equation.func()(equation.class, colorize-math(equation.body, i: i))
   } else if equation.has("body") {
     equation.func()(colorize-math(equation.body, i: i), ..copy-fields(equation, exclude: ("body",)))
   } else if equation.has("children") {

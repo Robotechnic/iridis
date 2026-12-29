@@ -5,7 +5,7 @@ Iridis is a package to colorize parenthesis in your typst document. Iridis is a 
 <!--EXCLUDE-->
 You can import the module with:
 ```typ
-#import "@preview/iridis:0.2.0": *
+#import "@preview/iridis:0.2.1": *
 ```
 <!--END-->
 
@@ -99,6 +99,10 @@ $
 ![example of math coloration](https://raw.githubusercontent.com/Robotechnic/iridis/master/tests/math/ref/1.png)
 
 ## Changelog
+
+### 0.2.1
+
+- Fix an issue with `math.class`
 
 ### 0.2.0
 
