@@ -17,3 +17,6 @@ module:
 	cp ./*.typ $(TARGET_DIR)/
 	sed -i "s/\/master\//\/$(VERSION)\//g" $(TARGET_DIR)/README.md
 	sed -i '/<!--EXCLUDE-->/,/<!--END-->/d' $(TARGET_DIR)/README.md
+
+format:
+	typstyle -i $(find . -type f -name "*.typ")
