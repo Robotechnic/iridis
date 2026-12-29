@@ -4,7 +4,7 @@ Iridis is a package to colorize parenthesis in your typst document. Iridis is a 
 
 <!--EXCLUDE-->
 You can import the module with:
-```typ
+```typ no-run
 #import "@preview/iridis:0.2.1": *
 ```
 <!--END-->
@@ -22,7 +22,7 @@ If the symbols are single characters, they are interpreted as normal strings but
 
 ## Exemples
 
-````typ
+````typ no-run
 #show: iridis.iridis-show
 
 ```rs
@@ -61,7 +61,7 @@ if __name__ == "__main__":
 
 ![example of code coloration](https://raw.githubusercontent.com/Robotechnic/iridis/master/tests/code/ref/1.png)
 
-```typ
+```typ no-run
 #show: iridis.iridis-show
 
 $
